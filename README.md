@@ -4,6 +4,8 @@ An interactive sound installation. A camera follows the visitor's hands and a Ma
 
 [Matteo Caruso Linardon](https://carusolinardon.com): concept, sound design, DSP and tracking development. Presented to the public at Teatro Miela, Trieste, on 5 November 2026.
 
+Project page: https://carusolinardon.com/ex-motu
+
 [![Code license: GPL v3](https://img.shields.io/badge/tracking%20code-GPL%20v3-blue.svg)](LICENSE) [![License: CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](LICENSE-CC-BY-NC-SA.md)
 
 [▶ Presentation video on YouTube](https://youtu.be/jGxfdk77W8s): the installation in use, with the camera tracking the visitor's hands and the Max/MSP engine responding in real time.
